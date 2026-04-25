@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 __author__ = 'Eric Van Cleve; Alex Vlasiuk'
 __license__ = 'GPL v.3'
 __version__ = '4.0b'
