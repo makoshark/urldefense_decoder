@@ -116,6 +116,9 @@ class URLDecoder:
 
 
 def main():
+    # pass bytes that aren't valid UTF-8 through unchanged
+    sys.stdin.reconfigure(errors='surrogateescape')
+    sys.stdout.reconfigure(errors='surrogateescape')
     urldec = URLDecoder()
     for line in sys.stdin:
         sys.stdout.write(urldec.decode(line))

@@ -3,6 +3,9 @@
 import sys
 
 def main():
+    # pass bytes that aren't valid UTF-8 through unchanged
+    sys.stdin.reconfigure(errors='surrogateescape')
+    sys.stdout.reconfigure(errors='surrogateescape')
     supress = False
 
     for line in sys.stdin:
